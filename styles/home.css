@@ -1,0 +1,197 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: none;
+     -moz-text-size-adjust: none;
+          text-size-adjust: none;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+ul[class],
+ol[class] {
+  list-style: none;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+h4,
+button,
+input,
+label {
+  line-height: 1.1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  word-break: keep-all;
+  text-wrap: balance;
+}
+
+a:not([class]) {
+  color: currentColor;
+  -webkit-text-decoration-skip: ink;
+          text-decoration-skip-ink: auto;
+}
+
+img,
+picture,
+canvas,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+:target {
+  scroll-margin-block: 5ex;
+}
+
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+html,
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+a {
+  text-decoration: none;
+  color: lightgray;
+}
+
+a:hover {
+  color: black;
+  font-weight: 600;
+}
+
+.center {
+  max-width: 99.9375rem;
+  margin-inline: auto;
+  padding-inline: 5rem;
+  margin-block-start: 2.625rem;
+}
+
+.quarter {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  font-family: Suit;
+  font-weight: 500;
+  font-size: 1.5rem;
+}
+
+.title {
+  font-family: Suit;
+  font-weight: 600;
+  font-size: 32.5rem;
+  line-height: 2.5rem;
+  margin-block-start: 14.375rem;
+  pointer-events: none;
+}
+
+.mainpageList {
+  font-family: Suit;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 2rem;
+  list-style: none;
+  color: lightgray;
+  margin-block-start: 14.375rem;
+}
+
+.mainpageList:has(.ch1:hover) .ch1Contents {
+  color: black;
+}
+
+.mainpageList:has(.ch2:hover) .ch2Contents {
+  color: black;
+}
+
+.mainpageList:has(.ch3:hover) .ch3Contents {
+  color: black;
+}
+
+.mainpageList:has(.ch4:hover) .ch4Contents {
+  color: black;
+}
+
+.mainpageList:has(.ch5:hover) .ch5Contents {
+  color: black;
+}
+
+.mainpageList:has(.ch1Contents:hover) .ch1 {
+  color: black;
+}
+
+.mainpageList:has(.ch2Contents:hover) .ch2 {
+  color: black;
+}
+
+.mainpageList:has(.ch3Contents:hover) .ch3 {
+  color: black;
+}
+
+.mainpageList:has(.ch4Contents:hover) .ch4 {
+  color: black;
+}
+
+.mainpageList:has(.ch5Contents:hover) .ch5 {
+  color: black;
+}/*# sourceMappingURL=home.css.map */

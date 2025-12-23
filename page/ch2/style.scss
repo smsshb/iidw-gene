@@ -1,0 +1,174 @@
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Light.woff2")
+    format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Regular.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-Medium.woff2")
+    format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Suit";
+  src: url("https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_suit@1.0/SUIT-SemiBold.woff2")
+    format("woff2");
+  font-weight: 600;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: Suit;
+}
+
+html {
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  scroll-padding-block: 2.5rem;
+  container-type: scroll-state;
+  container-name: scroller;
+}
+
+img,
+picture,
+canvas,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+  margin-block: 0.75rem;
+  border: 0.0625rem solid lightgray;
+}
+
+body {
+  max-width: 99.9375rem;
+  margin-inline: auto;
+  padding-inline: 5rem;
+}
+
+nav {
+  position: fixed;
+  width: calc(100vw / 4);
+  height: 100vh;
+  top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+nav a {
+  color: lightgray;
+  text-decoration: none;
+  font-family: Suit;
+  font-size: 1.25rem;
+  line-height: 2rem;
+  font-weight: 600;
+}
+
+nav a.active,
+nav a:hover,
+.depth1 {
+  color: black;
+}
+
+.depth2 {
+  padding-left: 1.875rem;
+}
+
+.depth0 {
+  font-family: Suit;
+  font-size: 2.25rem;
+  line-height: 3rem;
+  font-weight: 600;
+  margin-top: auto;
+  padding-bottom: 5rem;
+}
+
+main {
+  width: auto;
+  margin-left: calc(100vw / 4);
+}
+
+section {
+  scroll-snap-align: start;
+  margin-block: 2.5rem;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 1.25rem;
+}
+
+h2 {
+  font-family: Suit;
+  font-size: 1.5rem;
+  line-height: 2.25rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.bodytext {
+  grid-column: span 5;
+  font-family: Suit;
+  font-size: 1rem;
+  line-height: 1.875rem;
+  font-weight: normal;
+}
+
+.description {
+  grid-column: span 3;
+  font-family: Suit;
+  font-size: 0.875rem;
+  line-height: 1.3125rem;
+  font-weight: 300;
+}
+
+.back-to-top {
+  width: 3rem;
+  height: 3rem;
+  color: white;
+  text-align: center;
+  position: fixed;
+  bottom: 2.5rem;
+  right: 1.25rem;
+  translate: 5rem 0;
+  transition: 0.4s translate, 0.2s background-color;
+}
+.back-to-top {
+  text-decoration: none;
+  border-radius: 50%;
+  background-color: #00000077;
+  color: white;
+  font-size: 2.25rem;
+  padding-bottom: 0.625rem;
+}
+
+.back-to-top:hover,
+.back-to-top:focus {
+  background: #00000099;
+}
+
+@container scroller scroll-state(scrollable: top) {
+  .back-to-top {
+    translate: 0 0;
+  }
+}

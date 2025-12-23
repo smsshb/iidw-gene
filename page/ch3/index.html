@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CSS Template</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <a class="back-to-top" href="#" aria-label="Scroll back to top">↑</a>
+
+    <nav>
+      <a href="../ch1/index.html">DNA? 유전자?</a>
+      <a href="../ch2/index.html">세포분열</a>
+      <a href="../ch3/index.html" class="depth1">유전법칙</a>
+      <a href="#s1" data-target="s1" class="depth2">멘델의 완두콩 실험</a>
+      <a href="#s2" data-target="s2" class="depth2">혈액형</a>
+      <a href="../ch4/index.html">유전자가 결정하는 것들</a>
+      <a href="../ch5/index.html">후성유전학</a>
+      <a href="../../index.html" class="depth0"
+        >유전자는 <br />나의<br />
+        어디까지<br />
+        결정하는가</a
+      >
+    </nav>
+    <main id="snapMain">
+      <section id="s1">
+        <h2>멘델의 완두콩 실험</h2>
+        <div class="wrapper">
+          <div class="bodytext">
+            19세기 초, 사람들은 부모의 특징이 섞여서 자식에게 전달된다고
+            믿었습니다. 흰 털과 검은 털의 자식은 회색 털을 가진다는 느낌으로
+            말이죠. 하지만 멘델은 완두콩 실험을 통해 부모의 형질은 섞이는 것이
+            아니라 ‘조합’된다는 사실을 밝혀냈습니다.
+          </div>
+        </div>
+        <img src="../res/ch3-1.jpg" alt="멘델의 완두콩 실험" />
+        <div class="wrapper">
+          <div class="bodytext">
+            동그란 콩과 주름진 콩을 교배했을 때 1세대에서는 모두 동그란 콩이
+            나왔지만, 이 1세대들을 다시 교배했을 때는 3:1의 비율로 동그란 콩과
+            주름진 콩이 나왔습니다. 이게 바로 우성.열성의 법칙, 즉 분리의
+            법칙입니다. 부모로부터 받은 형질이 단순히 섞이는 게 아니라, 세대를
+            거치며 ‘표현’되거나 ‘숨겨지는’ 형태로 나타난다는 겁니다. 이 외에도
+            멘델은 유전자는 쌍으로 존재하며, 분리되어 전달된다는 사실을
+            밝혔습니다.
+          </div>
+          <div class="description">
+            멘델의 유전법칙 중 독립의 법칙 | 사진 출처 모두의 과학 브런치,
+            https://brunch.co.kr/@sciforus/74
+          </div>
+        </div>
+      </section>
+
+      <section id="s2">
+        <h2>혈액형</h2>
+        <img src="../res/ch3-2.png" alt="혈액형" />
+        <div class="wrapper">
+          <div class="bodytext">
+            이 원리는 사람의 혈액형에서도 그대로 적용됩니다. 사람의 혈액형은
+            A형, B형, AB형, O형으로 나뉘며, 이는 A, B, O라는 유전자의 조합으로
+            결정됩니다. 여기서 A와 B는 우성, O는 열성의 성질을 가집니다. 그래서
+            A 유전자와 O 유전자를 함께 가지면 A형, B와 O를 가지면 B형이 됩니다.
+            A와 B를 함께 가지면 두 성질이 모두 나타나 AB형이 되고, O 유전자만 두
+            개를 가질 때만 O형이 됩니다. 부모에게서 각각 하나씩 유전자를
+            물려받기 때문에, 부모의 혈액형에 따라 자녀의 혈액형은 정해진 범위
+            안에서만 나타납니다. 예를 들어 A형 부모와 B형 부모 사이에서는 A형,
+            B형, AB형, O형이 모두 나올 수 있지만, O형 부모 두 명 사이에서는
+            O형만 나올 수 있습니다. 이는 멘델이 완두콩 실험에서 발견한 유전자의
+            분리와 조합 원리와 정확히 같은 방식입니다. 즉, 멘델의 완두콩 실험은
+            식물에만 해당하는 이야기가 아니라, 사람의 혈액형처럼 우리 몸의 유전
+            형질을 이해하는 기본 원리를 설명해 주는 실험이라고 할 수 있습니다.
+          </div>
+          <div class="description">
+            ABO 혈액형의 유전 | 사진 출처 자바실험실,
+            https://javalab.org/ko/abo_blood_type/
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
